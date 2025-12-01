@@ -1,0 +1,11 @@
+{
+  "name": "wealthgenerator-auth",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Auth + Base44 proxy backend for Wealth Generator (Vercel serverless).",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
